@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Aggregator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📰 HEADLINERS </h1>
+    <input type="text" id="searchInput" placeholder="Search news.....">
+    <button onclick="searchNews()">Search</button>
+  </header>
+
+  <nav>
+    <button onclick="fetchNews('technology')">Technology</button>
+    <button onclick="fetchNews('sports')">Sports</button>
+    <button onclick="fetchNews('health')">Health</button>
+    <button onclick="fetchNews('business')">Business</button>
+    <button onclick="fetchNews('entertainment')">Entertainment</button>
+  </nav>
+
+  <main id="newsContainer"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
